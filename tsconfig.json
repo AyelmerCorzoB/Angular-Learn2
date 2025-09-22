@@ -3,6 +3,19 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@enviroments/*": ["src/environments/*"],
+      "@gifs/services/*": [
+        "src/app/gifs/services/*"
+      ],
+      "@gifs/interfaces/*": [
+        "src/app/gifs/interfaces/*"
+      ],
+      "@gifs/mapper/*": [
+        "src/app/gifs/mapper/*"
+      ]
+    },
     "outDir": "./dist/out-tsc",
     "strict": true,
     "noImplicitOverride": true,
